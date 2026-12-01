@@ -1,0 +1,13 @@
+# Julia Saidnia
+
+> Talent Acquisition Operations Leader based in Los Angeles. 10+ years of full-cycle hiring and recruiting operations: requisition setup, funnel reporting, interview process design, agency spend, onboarding, and 30/60/90 day new hire check-ins. Author of The Talent Partner Ledger field guide series.
+
+## Profile
+- [Website](https://YOUR-GITHUB-USERNAME.github.io/): summary, results, applicant-to-day-90 lifecycle, Value Ledger, AI approach, guides, FAQ, and a contact form
+
+## Key facts
+- Roles: Talent Acquisition Operations Leader; Recruiting Analytics and Reporting; ATS and Process Design; Recruiting Team Lead
+- Systems: Workday (including requisition and job profile builds), Greenhouse, Lever, Ashby
+- Results: $2.7M+ agency fees avoided; 28% reduction in time-to-fill at Prodege; hiring manager satisfaction up 35% at Prodege; offer forecasting accuracy up 35% at Relativity Space; 90%+ offer acceptance at Prodege, Relativity Space, and VideoAmp; 200+ hires
+- Frameworks: the Value Ledger (time, decision quality, architecture, risk, trust); AI zones (automate, augment, protect)
+- Contact: use the contact form on the website
